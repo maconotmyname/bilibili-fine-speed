@@ -1,0 +1,16 @@
+{
+  "name": "bilibili-fine-speed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fine-grained playback speed control for Bilibili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --check bilibili-fine-speed.user.js && node tests/test.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "29.1.1"
+  }
+}
